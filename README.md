@@ -4,9 +4,9 @@ Distinction graduate in Computer Science and Statistics (UNSW), based in Sydney.
 Open to junior software and data roles, and freelance projects for small organisations (web apps, reporting tools, data cleaning).
 
 ## What I've built
-- **Cheque and financial record management system**: MERN + TypeScript, deployed on Render. Built for a family member's business. [Repo](https://github.com/M-Ayoob-A/cheque_mgmt)
+- **Cheque and financial record management system**: MERN + TypeScript, deployed on Render. Built for a family member's business. [Repo Link](https://github.com/M-Ayoob-A/cheque_mgmt)
 - **Maths exam builder**: extracts questions from exam PDFs with the Gemini API into a question bank and exports new papers; built for a school teacher; work in progress, planning to link here soon.
-- **TfNSW GTFS analysis**: Python, pandas and SQLite summary statistics on Sydney public transport data. [repo link]
+- **TfNSW GTFS analysis**: Python, pandas and SQLite summary statistics on Sydney public transport data. [Repo Link](https://github.com/M-Ayoob-A/python-projects)
 
 ## Working on now
 - Transit × Census Explorer: joining GTFS stops to ABS Census and SEIFA data
